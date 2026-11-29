@@ -27,6 +27,7 @@
 | [2443-sum-of-number-and-its-reverse](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2443-sum-of-number-and-its-reverse) |
 | [2485-find-the-pivot-integer](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2485-find-the-pivot-integer) |
 | [2582-pass-the-pillow](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2582-pass-the-pillow) |
+| [2748-number-of-beautiful-pairs](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2748-number-of-beautiful-pairs) |
 | [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3178-find-the-child-who-has-the-ball-after-k-seconds) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3360-stone-removal-game](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3360-stone-removal-game) |
@@ -67,6 +68,7 @@
 | [2341-maximum-number-of-pairs-in-array](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2364-count-number-of-bad-pairs](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2364-count-number-of-bad-pairs) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
+| [2748-number-of-beautiful-pairs](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2748-number-of-beautiful-pairs) |
 | [2856-minimum-array-length-after-pair-removals](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2856-minimum-array-length-after-pair-removals) |
 | [3941-password-strength](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3941-password-strength) |
 ## String
@@ -118,6 +120,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
+| [2748-number-of-beautiful-pairs](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2748-number-of-beautiful-pairs) |
 | [2856-minimum-array-length-after-pair-removals](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2856-minimum-array-length-after-pair-removals) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -220,12 +223,14 @@
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2364-count-number-of-bad-pairs](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2364-count-number-of-bad-pairs) |
+| [2748-number-of-beautiful-pairs](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2748-number-of-beautiful-pairs) |
 | [2856-minimum-array-length-after-pair-removals](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2856-minimum-array-length-after-pair-removals) |
 ## Number Theory
 |  |
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1492-the-kth-factor-of-n) |
 | [2427-number-of-common-factors](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2427-number-of-common-factors) |
+| [2748-number-of-beautiful-pairs](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2748-number-of-beautiful-pairs) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Prime Factorization
 |  |
