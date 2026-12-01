@@ -8,6 +8,7 @@
 ## Math
 |  |
 | ------- |
+| [0263-ugly-number](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0263-ugly-number) |
 | [0319-bulb-switcher](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0633-sum-of-square-numbers](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0633-sum-of-square-numbers) |
