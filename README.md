@@ -14,6 +14,7 @@
 | [0633-sum-of-square-numbers](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0633-sum-of-square-numbers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0877-stone-game](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0877-stone-game) |
+| [1201-ugly-number-iii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1201-ugly-number-iii) |
 | [1227-airplane-seat-assignment-probability](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1227-airplane-seat-assignment-probability) |
 | [1492-the-kth-factor-of-n](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1492-the-kth-factor-of-n) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1561-maximum-number-of-coins-you-can-get) |
@@ -179,6 +180,7 @@
 | [0532-k-diff-pairs-in-an-array](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0633-sum-of-square-numbers](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0633-sum-of-square-numbers) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0786-k-th-smallest-prime-fraction) |
+| [1201-ugly-number-iii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [2856-minimum-array-length-after-pair-removals](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2856-minimum-array-length-after-pair-removals) |
@@ -229,6 +231,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1201-ugly-number-iii) |
 | [1492-the-kth-factor-of-n](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1492-the-kth-factor-of-n) |
 | [2427-number-of-common-factors](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2427-number-of-common-factors) |
 | [2748-number-of-beautiful-pairs](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2748-number-of-beautiful-pairs) |
@@ -262,10 +265,12 @@
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1201-ugly-number-iii) |
 | [2427-number-of-common-factors](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2427-number-of-common-factors) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1201-ugly-number-iii) |
 | [2427-number-of-common-factors](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2427-number-of-common-factors) |
 ## Brainteaser
 |  |
@@ -310,6 +315,18 @@
 |  |
 | ------- |
 | [1395-count-number-of-teams](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1395-count-number-of-teams) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
 | 3 | [Find if Digit Game Can Be Won](./LeetCode/Easy/Find%20if%20Digit%20Game%20Can%20Be%20Won) | [LeetCode](https://leetcode.com/problems/find-if-digit-game-can-be-won/) | Easy | 26 Oct 2026 | 01:38 pm |
 | 4 | [Number of Ways to Buy Pens and Pencils](./LeetCode/Medium/Number%20of%20Ways%20to%20Buy%20Pens%20and%20Pencils) | [LeetCode](https://leetcode.com/problems/number-of-ways-to-buy-pens-and-pencils/) | Medium | 26 Oct 2026 | 02:47 pm |
