@@ -1,22 +1,16 @@
 class Solution {
 public:
     string resultingString(string s) {
-        stack<char> st;
-        int i=0;
-        while(i < s.length()) {
-            if(st.size() == 0) st.push(s[i]);
-            else if(s[i] == st.top()+1 || s[i] == st.top() - 1) st.pop();
-            else if((s[i] == 'a' && st.top() == 'z') || (s[i] == 'z' && st.top() == 'a')) st.pop();
-            else st.push(s[i]);
-            i++;
-        }
         string ans = "";
-        int x = st.size();
-        for(int i=0;i<x;i++) {
-            ans += st.top();
-            st.pop();
+        int i=0;
+        for(char c : s) {
+            if(!ans.empty() && 
+             ((c == ans.back() + 1 || c == ans.back() -1) || 
+             (c == 'z' && ans.back() == 'a') ||
+             (c == 'a' && ans.back() == 'z'))
+            ) ans.pop_back();
+            else ans.push_back(c);
         }
-        reverse(ans.begin(), ans.end());
         return ans;
     }
 };
