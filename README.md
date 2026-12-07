@@ -85,7 +85,6 @@
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
-| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -155,7 +154,6 @@
 | [1227-airplane-seat-assignment-probability](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1227-airplane-seat-assignment-probability) |
 | [1395-count-number-of-teams](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1395-count-number-of-teams) |
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1525-number-of-good-ways-to-split-a-string) |
-| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3857-minimum-cost-to-split-into-ones](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3857-minimum-cost-to-split-into-ones) |
 ## Bit Manipulation
 |  |
@@ -215,7 +213,6 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1877-minimize-maximum-pair-sum-in-array) |
-| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [2856-minimum-array-length-after-pair-removals](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2856-minimum-array-length-after-pair-removals) |
@@ -399,3 +396,4 @@
 | 12 | [Minimum Number of Changes to Make Binary String Beautiful](./LeetCode/Medium/Minimum%20Number%20of%20Changes%20to%20Make%20Binary%20String%20Beautiful) | [LeetCode](https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium | 18 Nov 2026 | 11:11 am |
 | 13 | [Count Number of Bad Pairs](./LeetCode/Medium/Count%20Number%20of%20Bad%20Pairs) | [LeetCode](https://leetcode.com/problems/count-number-of-bad-pairs/) | Medium | 19 Nov 2026 | 06:37 pm |
 | 14 | [Count Dominant Elements](./LeetCode/Easy/Count%20Dominant%20Elements) | [LeetCode](https://leetcode.com/problems/count-dominant-elements/) | Easy | 28 Nov 2026 | 04:34 pm |
+| 15 | [Minimum Number of Food Buckets to Feed the Hamsters](./LeetCode/Medium/Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters) | [LeetCode](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | 08 Dec 2026 | 01:01 am |
