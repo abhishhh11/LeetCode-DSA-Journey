@@ -72,6 +72,7 @@
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2301-match-substring-after-replacement](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2301-match-substring-after-replacement) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2364-count-number-of-bad-pairs](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2364-count-number-of-bad-pairs) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
@@ -91,6 +92,7 @@
 | [2185-counting-words-with-a-given-prefix](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2301-match-substring-after-replacement](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2301-match-substring-after-replacement) |
 | [2390-removing-stars-from-a-string](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2390-removing-stars-from-a-string) |
 | [2785-sort-vowels-in-a-string](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2785-sort-vowels-in-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -129,6 +131,7 @@
 | [2255-count-prefixes-of-a-given-string](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2256-minimum-average-difference](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2256-minimum-average-difference) |
 | [2270-number-of-ways-to-split-array](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2270-number-of-ways-to-split-array) |
+| [2301-match-substring-after-replacement](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2301-match-substring-after-replacement) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2364-count-number-of-bad-pairs](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2364-count-number-of-bad-pairs) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -169,6 +172,7 @@
 |  |
 | ------- |
 | [2185-counting-words-with-a-given-prefix](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2185-counting-words-with-a-given-prefix) |
+| [2301-match-substring-after-replacement](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2301-match-substring-after-replacement) |
 ## Two Pointers
 |  |
 | ------- |
