@@ -102,6 +102,7 @@
 | [3856-trim-trailing-vowels](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3856-trim-trailing-vowels) |
 | [3884-first-matching-character-from-both-ends](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3884-first-matching-character-from-both-ends) |
 | [3941-password-strength](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3941-password-strength) |
+| [3983-subsequence-after-one-replacement](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3983-subsequence-after-one-replacement) |
 ## Array
 |  |
 | ------- |
@@ -192,6 +193,7 @@
 | [2856-minimum-array-length-after-pair-removals](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2856-minimum-array-length-after-pair-removals) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3884-first-matching-character-from-both-ends](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3983-subsequence-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
