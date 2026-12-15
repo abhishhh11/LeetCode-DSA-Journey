@@ -128,6 +128,7 @@
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1909-remove-one-element-to-make-the-array-strictly-increasing](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1909-remove-one-element-to-make-the-array-strictly-increasing) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2097-valid-arrangement-of-pairs) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2185-counting-words-with-a-given-prefix) |
@@ -332,6 +333,7 @@
 |  |
 | ------- |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [1992-find-all-groups-of-farmland](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1992-find-all-groups-of-farmland) |
 ## Primality Test
 |  |
 | ------- |
@@ -361,12 +363,14 @@
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
 |  |
 | ------- |
