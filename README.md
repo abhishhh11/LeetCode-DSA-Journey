@@ -8,6 +8,7 @@
 ## Math
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0263-ugly-number](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0263-ugly-number) |
 | [0319-bulb-switcher](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -112,6 +113,7 @@
 | [0053-maximum-subarray](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0053-maximum-subarray) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0216-combination-sum-iii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0216-combination-sum-iii) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -288,6 +290,7 @@
 ## Stack
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0503-next-greater-element-ii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0503-next-greater-element-ii) |
 | [2390-removing-stars-from-a-string](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2390-removing-stars-from-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3561-resulting-string-after-adjacent-removals) |
