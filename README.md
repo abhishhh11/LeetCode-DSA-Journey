@@ -9,6 +9,7 @@
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0227-basic-calculator-ii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0227-basic-calculator-ii) |
 | [0263-ugly-number](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0263-ugly-number) |
 | [0319-bulb-switcher](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -87,6 +88,7 @@
 ## String
 |  |
 | ------- |
+| [0227-basic-calculator-ii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0227-basic-calculator-ii) |
 | [0345-reverse-vowels-of-a-string](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0345-reverse-vowels-of-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1189-maximum-number-of-balloons) |
 | [1202-smallest-string-with-swaps](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1202-smallest-string-with-swaps) |
@@ -291,6 +293,7 @@
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0227-basic-calculator-ii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0227-basic-calculator-ii) |
 | [0503-next-greater-element-ii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0503-next-greater-element-ii) |
 | [2390-removing-stars-from-a-string](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2390-removing-stars-from-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3561-resulting-string-after-adjacent-removals) |
