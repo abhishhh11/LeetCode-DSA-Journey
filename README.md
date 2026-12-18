@@ -446,3 +446,4 @@
 | 14 | [Count Dominant Elements](./LeetCode/Easy/Count%20Dominant%20Elements) | [LeetCode](https://leetcode.com/problems/count-dominant-elements/) | Easy | 28 Nov 2026 | 04:34 pm |
 | 15 | [Minimum Number of Food Buckets to Feed the Hamsters](./LeetCode/Medium/Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters) | [LeetCode](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | 08 Dec 2026 | 01:01 am |
 | 16 | [Subarray Sum Equals K](./LeetCode/Medium/Subarray%20Sum%20Equals%20K) | [LeetCode](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | 18 Dec 2026 | 11:06 pm |
+| 17 | [Amount of Time for Binary Tree to Be Infected](./LeetCode/Medium/Amount%20of%20Time%20for%20Binary%20Tree%20to%20Be%20Infected) | [LeetCode](https://leetcode.com/problems/amount-of-time-for-binary-tree-to-be-infected/) | Medium | 19 Dec 2026 | 12:25 am |
