@@ -69,6 +69,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0049-group-anagrams) |
 | [0138-copy-list-with-random-pointer](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0138-copy-list-with-random-pointer) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -89,6 +90,7 @@
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0049-group-anagrams) |
 | [0227-basic-calculator-ii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0227-basic-calculator-ii) |
 | [0345-reverse-vowels-of-a-string](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0345-reverse-vowels-of-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1189-maximum-number-of-balloons) |
@@ -112,6 +114,7 @@
 ## Array
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0053-maximum-subarray) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -223,6 +226,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0049-group-anagrams) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0532-k-diff-pairs-in-an-array) |
