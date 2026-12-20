@@ -143,6 +143,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2215-find-the-difference-of-two-arrays) |
@@ -311,12 +312,14 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0227-basic-calculator-ii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0227-basic-calculator-ii) |
 | [0503-next-greater-element-ii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0503-next-greater-element-ii) |
+| [2104-sum-of-subarray-ranges](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2104-sum-of-subarray-ranges) |
 | [2390-removing-stars-from-a-string](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2390-removing-stars-from-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0503-next-greater-element-ii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0503-next-greater-element-ii) |
+| [2104-sum-of-subarray-ranges](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2104-sum-of-subarray-ranges) |
 ## Euclidean Algorithm
 |  |
 | ------- |
