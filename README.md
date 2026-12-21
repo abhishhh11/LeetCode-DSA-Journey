@@ -314,6 +314,7 @@
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0227-basic-calculator-ii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0227-basic-calculator-ii) |
+| [0232-implement-queue-using-stacks](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0232-implement-queue-using-stacks) |
 | [0503-next-greater-element-ii](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0503-next-greater-element-ii) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2390-removing-stars-from-a-string](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2390-removing-stars-from-a-string) |
@@ -450,7 +451,12 @@
 ## Queue
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0232-implement-queue-using-stacks) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+## Design
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
 | 3 | [Find if Digit Game Can Be Won](./LeetCode/Easy/Find%20if%20Digit%20Game%20Can%20Be%20Won) | [LeetCode](https://leetcode.com/problems/find-if-digit-game-can-be-won/) | Easy | 26 Oct 2026 | 01:38 pm |
 | 4 | [Number of Ways to Buy Pens and Pencils](./LeetCode/Medium/Number%20of%20Ways%20to%20Buy%20Pens%20and%20Pencils) | [LeetCode](https://leetcode.com/problems/number-of-ways-to-buy-pens-and-pencils/) | Medium | 26 Oct 2026 | 02:47 pm |
