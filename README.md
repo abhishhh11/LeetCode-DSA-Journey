@@ -242,6 +242,7 @@
 | [0532-k-diff-pairs-in-an-array](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0786-k-th-smallest-prime-fraction) |
 | [1202-smallest-string-with-swaps](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1202-smallest-string-with-swaps) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1657-determine-if-two-strings-are-close](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1657-determine-if-two-strings-are-close) |
@@ -400,6 +401,7 @@
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [1202-smallest-string-with-swaps](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1992-find-all-groups-of-farmland](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
@@ -462,6 +464,18 @@
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0232-implement-queue-using-stacks) |
+## Tree
+|  |
+| ------- |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1305-all-elements-in-two-binary-search-trees) |
+## Binary Search Tree
+|  |
+| ------- |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1305-all-elements-in-two-binary-search-trees) |
+## Binary Tree
+|  |
+| ------- |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1305-all-elements-in-two-binary-search-trees) |
 <!---LeetCode Topics End-->
 | 3 | [Find if Digit Game Can Be Won](./LeetCode/Easy/Find%20if%20Digit%20Game%20Can%20Be%20Won) | [LeetCode](https://leetcode.com/problems/find-if-digit-game-can-be-won/) | Easy | 26 Oct 2026 | 01:38 pm |
 | 4 | [Number of Ways to Buy Pens and Pencils](./LeetCode/Medium/Number%20of%20Ways%20to%20Buy%20Pens%20and%20Pencils) | [LeetCode](https://leetcode.com/problems/number-of-ways-to-buy-pens-and-pencils/) | Medium | 26 Oct 2026 | 02:47 pm |
