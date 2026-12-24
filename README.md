@@ -500,3 +500,4 @@
 | 17 | [Amount of Time for Binary Tree to Be Infected](./LeetCode/Medium/Amount%20of%20Time%20for%20Binary%20Tree%20to%20Be%20Infected) | [LeetCode](https://leetcode.com/problems/amount-of-time-for-binary-tree-to-be-infected/) | Medium | 19 Dec 2026 | 12:25 am |
 | 18 | [Check If String Is a Prefix of Array](./LeetCode/Easy/Check%20If%20String%20Is%20a%20Prefix%20of%20Array) | [LeetCode](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | 19 Dec 2026 | 11:30 am |
 | 19 | [Sum of Subarray Ranges](./LeetCode/Medium/Sum%20of%20Subarray%20Ranges) | [LeetCode](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium | 20 Dec 2026 | 02:19 pm |
+| 20 | [Bulb Switcher](./LeetCode/Medium/Bulb%20Switcher) | [LeetCode](https://leetcode.com/problems/bulb-switcher/) | Medium | 24 Dec 2026 | 12:45 pm |
