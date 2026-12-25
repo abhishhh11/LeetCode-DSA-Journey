@@ -404,6 +404,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0404-sum-of-left-leaves](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0404-sum-of-left-leaves) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [1202-smallest-string-with-swaps](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -413,6 +414,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0404-sum-of-left-leaves](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0404-sum-of-left-leaves) |
 | [1202-smallest-string-with-swaps](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1992-find-all-groups-of-farmland) |
@@ -473,6 +475,7 @@
 ## Tree
 |  |
 | ------- |
+| [0404-sum-of-left-leaves](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0404-sum-of-left-leaves) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Binary Search Tree
 |  |
@@ -481,6 +484,7 @@
 ## Binary Tree
 |  |
 | ------- |
+| [0404-sum-of-left-leaves](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0404-sum-of-left-leaves) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1305-all-elements-in-two-binary-search-trees) |
 <!---LeetCode Topics End-->
 | 3 | [Find if Digit Game Can Be Won](./LeetCode/Easy/Find%20if%20Digit%20Game%20Can%20Be%20Won) | [LeetCode](https://leetcode.com/problems/find-if-digit-game-can-be-won/) | Easy | 26 Oct 2026 | 01:38 pm |
