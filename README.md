@@ -44,7 +44,6 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3857-minimum-cost-to-split-into-ones](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3857-minimum-cost-to-split-into-ones) |
-| [3894-traffic-signal-color](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3895-count-digit-appearances) |
 ## Prefix Sum
 |  |
@@ -71,7 +70,6 @@
 | [3360-stone-removal-game](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3842-toggle-light-bulbs) |
-| [3894-traffic-signal-color](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -127,7 +125,6 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3856-trim-trailing-vowels](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3856-trim-trailing-vowels) |
 | [3884-first-matching-character-from-both-ends](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3884-first-matching-character-from-both-ends) |
-| [3894-traffic-signal-color](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3894-traffic-signal-color) |
 | [3941-password-strength](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3941-password-strength) |
 | [3983-subsequence-after-one-replacement](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3983-subsequence-after-one-replacement) |
 ## Array
@@ -519,3 +516,4 @@
 | 18 | [Check If String Is a Prefix of Array](./LeetCode/Easy/Check%20If%20String%20Is%20a%20Prefix%20of%20Array) | [LeetCode](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | 19 Dec 2026 | 11:30 am |
 | 19 | [Sum of Subarray Ranges](./LeetCode/Medium/Sum%20of%20Subarray%20Ranges) | [LeetCode](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium | 20 Dec 2026 | 02:19 pm |
 | 20 | [Bulb Switcher](./LeetCode/Medium/Bulb%20Switcher) | [LeetCode](https://leetcode.com/problems/bulb-switcher/) | Medium | 24 Dec 2026 | 12:45 pm |
+| 21 | [Traffic Signal Color](./LeetCode/Easy/Traffic%20Signal%20Color) | [LeetCode](https://leetcode.com/problems/traffic-signal-color/) | Easy | 27 Dec 2026 | 05:54 pm |
