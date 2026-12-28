@@ -54,7 +54,6 @@
 | [2485-find-the-pivot-integer](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2485-find-the-pivot-integer) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
-| [3964-minimum-lights-to-illuminate-a-road](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Simulation
 |  |
 | ------- |
@@ -185,7 +184,6 @@
 | [3842-toggle-light-bulbs](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3895-count-digit-appearances](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3895-count-digit-appearances) |
-| [3964-minimum-lights-to-illuminate-a-road](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -524,3 +522,4 @@
 | 19 | [Sum of Subarray Ranges](./LeetCode/Medium/Sum%20of%20Subarray%20Ranges) | [LeetCode](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium | 20 Dec 2026 | 02:19 pm |
 | 20 | [Bulb Switcher](./LeetCode/Medium/Bulb%20Switcher) | [LeetCode](https://leetcode.com/problems/bulb-switcher/) | Medium | 24 Dec 2026 | 12:45 pm |
 | 21 | [Traffic Signal Color](./LeetCode/Easy/Traffic%20Signal%20Color) | [LeetCode](https://leetcode.com/problems/traffic-signal-color/) | Easy | 27 Dec 2026 | 05:54 pm |
+| 22 | [Minimum Lights to Illuminate a Road](./LeetCode/Medium/Minimum%20Lights%20to%20Illuminate%20a%20Road) | [LeetCode](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | 29 Dec 2026 | 12:26 am |
