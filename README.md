@@ -54,6 +54,7 @@
 | [2485-find-the-pivot-integer](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2485-find-the-pivot-integer) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Simulation
 |  |
 | ------- |
@@ -184,6 +185,7 @@
 | [3842-toggle-light-bulbs](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3895-count-digit-appearances](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3895-count-digit-appearances) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Pigeonhole Principle
 |  |
 | ------- |
