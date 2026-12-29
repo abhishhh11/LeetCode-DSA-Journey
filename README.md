@@ -179,6 +179,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3842-toggle-light-bulbs) |
@@ -203,6 +204,7 @@
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3857-minimum-cost-to-split-into-ones](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3857-minimum-cost-to-split-into-ones) |
 ## Bit Manipulation
@@ -212,6 +214,7 @@
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3370-smallest-number-with-all-set-bits) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## String Matching
 |  |
 | ------- |
@@ -443,10 +446,12 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1791-find-center-of-star-graph](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/2097-valid-arrangement-of-pairs) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -502,6 +507,10 @@
 | ------- |
 | [0404-sum-of-left-leaves](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/0404-sum-of-left-leaves) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/1305-all-elements-in-two-binary-search-trees) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/abhishhh11/LeetCode-DSA-Journey/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
 | 3 | [Find if Digit Game Can Be Won](./LeetCode/Easy/Find%20if%20Digit%20Game%20Can%20Be%20Won) | [LeetCode](https://leetcode.com/problems/find-if-digit-game-can-be-won/) | Easy | 26 Oct 2026 | 01:38 pm |
 | 4 | [Number of Ways to Buy Pens and Pencils](./LeetCode/Medium/Number%20of%20Ways%20to%20Buy%20Pens%20and%20Pencils) | [LeetCode](https://leetcode.com/problems/number-of-ways-to-buy-pens-and-pencils/) | Medium | 26 Oct 2026 | 02:47 pm |
